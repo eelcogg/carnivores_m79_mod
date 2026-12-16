@@ -29,14 +29,6 @@ Notice how the dinosaur comes in for a closer look during the reload. That’s t
 
 ![Rendered views of the walnut finish, open launcher and gloved hand loading a round](M79-materials.png)
 
-**What happened to the 2.5 seconds I had to reconsider?** We’ve eliminated the wait! Please do all your reconsidering in advance. A nearby explosion can take you out too.
-
-![Rendered explosion with fire, dust, debris and drifting smoke](M79-explosion.gif)
-
-The smoke hangs around for up to 3.5 seconds. The dinosaurs generally don’t.
-
-*The shoreline hunt is actual gameplay. The model and explosion previews are external renders.*
-
 ## Installation
 
 1. Download [**M79.zip**](https://github.com/eelcogg/carnivores_m79_mod/raw/v0.7.4/M79.zip) and leave it zipped.
