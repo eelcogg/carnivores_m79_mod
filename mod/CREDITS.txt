@@ -1,0 +1,26 @@
+Opening and reload sounds by Cthorthu
+M79 Grenade Launcher - Reload Sound - Modders Resource
+https://www.nexusmods.com/fallout4/mods/40134
+"M79 open.wav" and "M79 load, close 02.wav" were edited, mixed and synchronized to the reload animation.
+
+Launch sound: Grenade_Fire_03.wav by Sabian Hibbs (xFromarge1), CC0 1.0
+https://freesound.org/people/xFromarge1/sounds/520051/
+https://creativecommons.org/publicdomain/zero/1.0/
+HQ MP3 preview converted to mono PCM at 22050 Hz and level adjusted.
+
+M79 adapts the Hand Grenade Lua, projectile and plume. Only the explosion audio is reused.
+
+Hand Grenade Mod 0.17.2 by eelcogg
+https://github.com/eelcogg/carnivores_handgrenade_mod
+Original code, models, textures and animations by eelcogg, created with AI assistance.
+Licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+
+Audio is separately credited and excluded from the CC BY grant.
+Grenade Sound Effect (NO Copyright) by The Audio Horizon SFX
+https://www.youtube.com/watch?v=UYqNUo7GioU
+Used under the creator's unrestricted royalty-free permission.
+Edited into throw, landing and explosion clips and converted to WAV.
+
+Built for the Carnivores PC port 2.7.0 using the Carnivores Modding API.
+https://dinohunter213.github.io/Carnivores-Modding-API/

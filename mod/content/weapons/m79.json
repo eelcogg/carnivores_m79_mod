@@ -1,0 +1,17 @@
+{
+  "id": "m79_launcher",
+  "pellets": 1,
+  "loudness": 0,
+  "projectileSpeed": 0,
+  "recoil": 0,
+  "file": "m79view",
+  "rateFromAnimation": true,
+  "name": "M79 Grenade Launcher",
+  "info": "Explodes on first contact.\nOne shot per reload.",
+  "icon": "m79icon.tga",
+  "iconLocked": "m79lock.tga",
+  "base": "rifle",
+  "price": 0,
+  "ammoPrice": 0,
+  "magazine": 1
+}

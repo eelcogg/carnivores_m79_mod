@@ -1,0 +1,19 @@
+carnivores_character
+[general]
+title = M79
+model = m79view.3dn
+[animations]
+count = 4
+animation_id 0
+file = m79view0
+animation_id 1
+file = m79view1
+animation_id 2
+file = m79view2
+animation_id 3
+file = m79view3
+sound_index = 0
+[sounds]
+count = 1
+sound_id 0
+file = m79open
