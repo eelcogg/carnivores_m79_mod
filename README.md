@@ -4,8 +4,6 @@
 
 Ever hurled a grenade with every ounce of strength in your body, only to watch it land halfway between you and a T. rex?
 
-And then, to your absolute horror, watched the T. rex meet you halfway?
-
 **We heard you, folks. Mostly screaming, but we heard you.**
 
 Introducing the **M79 Grenade Launcher** for *Carnivores: Dinosaur Hunter HD*. From the people who brought you the Hand Grenade comes a revolutionary new invention that takes the hand out of the equation.
